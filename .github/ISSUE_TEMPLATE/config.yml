@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: I have exploit detail for one of these findings
+    url: https://github.com/RexStarBSV/electrumsvp-0.3.0-review/blob/main/CONTACT.md
+    about: Do not post it in an issue. Read CONTACT.md and say you have it without saying what it is.
+  - name: I maintain ElectrumSVP and want to receive the detailed report
+    url: https://github.com/RexStarBSV/electrumsvp-0.3.0-review/blob/main/SHARE.md
+    about: Open a private channel and it goes over in full, with no conditions.
