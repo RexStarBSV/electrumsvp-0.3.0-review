@@ -26,7 +26,7 @@ was skipped.
 
 ## Who took part
 
-**[kodyVim](https://github.com/emmydev9) ([@kodyvim](https://x.com/kodyvim))**, named with their
+**[kodyVim](https://github.com/emmydev9) ([@kodyvim_](https://x.com/kodyvim_))**, named with their
 consent, given when the review began and confirmed again for this public report.
 
 **One reviewer who asked not to be named**, which is respected here and everywhere else. Nothing in

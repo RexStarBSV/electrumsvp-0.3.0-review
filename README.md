@@ -27,7 +27,7 @@ ran to 14 December 2026, 17:10 UTC.
 
 In that week the findings were reviewed independently by two reviewers, working separately and
 without sight of each other's notes. [kodyVim](https://github.com/emmydev9)
-([@kodyvim](https://x.com/kodyvim)) consented to be named; the other asked not to be, and that is
+([@kodyvim_](https://x.com/kodyvim_)) consented to be named; the other asked not to be, and that is
 respected here. Between them the review validated all 21 original findings and all 21 severities, and
 added 24 further items. Which part of the result came from which reading is not stated, by request.
 

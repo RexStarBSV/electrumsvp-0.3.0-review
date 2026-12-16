@@ -118,7 +118,7 @@ Three reviewers were invited into a private, embargoed repository. Two took part
 and was not able to.
 
 The two worked separately, each with read-only access to the full detail, and neither saw the other's
-notes. **[kodyVim](https://github.com/emmydev9) ([@kodyvim](https://x.com/kodyvim)) consented to be
+notes. **[kodyVim](https://github.com/emmydev9) ([@kodyvim_](https://x.com/kodyvim_)) consented to be
 named, and confirmed that consent again for this public report. The other reviewer asked not to be
 named, and that is respected here and everywhere else.** Nothing in this report narrows who they are:
 not the order anyone appears in, not their timezone, not how they were reached, not any detail of how
