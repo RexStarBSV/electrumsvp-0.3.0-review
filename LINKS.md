@@ -35,6 +35,14 @@ anyone's word for it.
   there exactly. It matters to finding S-1 because the statement rests on a proviso, that the proof is
   correctly verified, and the proof side is the half that is not strict enough.
 
+**The maintainer's response, and mine** (added 22 December 2026, not part of PART-2.md)
+
+- His issue #48, opened 22 December 2026 at 00:03 UTC:
+  <https://github.com/TruthMachine/ElectrumSVP/issues/48>
+- His document, at the exact commit answered:
+  <https://github.com/TruthMachine/ElectrumSVP/blob/6d9e3f198d764e71ad3155e403f6f59e37cd6303/Project%20Response%20to%200.3.0%20Review%20Part%202.pdf>
+- My answer: [RESPONSE-TO-MAINTAINER.md](RESPONSE-TO-MAINTAINER.md)
+
 **What is deliberately not linked**
 
 The private repository used for the independent review is not named or linked. That is not reticence

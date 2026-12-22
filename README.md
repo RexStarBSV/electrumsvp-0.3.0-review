@@ -15,6 +15,7 @@ By RexStarBSV (RexStarBSV@protonmail.com).
 | want the findings | [PART-2.md, section 4](PART-2.md#4-the-findings) |
 | want the whole story in order, with links and timestamps | [LINKS.md](LINKS.md) |
 | want to know who checked this and how | [REVIEW.md](REVIEW.md) |
+| want my answer to the maintainer's response of 21 December | [RESPONSE-TO-MAINTAINER.md](RESPONSE-TO-MAINTAINER.md) |
 | want to help | [SHARE.md](SHARE.md) |
 | **are the maintainer** | [SHARE.md](SHARE.md), and please see the note below |
 
@@ -34,6 +35,11 @@ added 24 further items. Which part of the result came from which reading is not 
 Nothing has been fixed. At the time of publication the repository had a single branch at the same
 commit, no commit of any kind since the release, no release after v0.3.0, and no security policy or
 advisory.
+
+**Update, 22 December 2026.** Since 18 December the maintainer has committed changes that he cites as
+fixes for many of these findings, and he has published [a response](https://github.com/TruthMachine/ElectrumSVP/issues/48).
+None of those changes is in a release yet: v0.3.0 is still the version people download. I have not
+tested them. My answer is in [RESPONSE-TO-MAINTAINER.md](RESPONSE-TO-MAINTAINER.md).
 
 The combined result is 45 line items: 9 high severity, 34 medium, 2 low.
 
@@ -78,5 +84,6 @@ edited into the text.
 - [LINKS.md](LINKS.md): the record, with timestamps.
 - [SHARE.md](SHARE.md): how to help, and the request to the maintainer.
 - [NEXT-AUDIT.md](NEXT-AUDIT.md): the commitment to read the next release.
-- [CORRECTIONS.md](CORRECTIONS.md): empty at publication, by design.
+- [RESPONSE-TO-MAINTAINER.md](RESPONSE-TO-MAINTAINER.md): my answer to his response of 21 December.
+- [CORRECTIONS.md](CORRECTIONS.md): what was wrong here, with dates. Empty at publication, by design.
 - [CONTACT.md](CONTACT.md): how to reach me.
